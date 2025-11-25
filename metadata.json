@@ -1,0 +1,7 @@
+{
+  "name": "GeoMind - Location Reminders",
+  "description": "A smart, offline-capable location-based reminder app. Set geofenced tasks and get notified when you arrive. Works on minimal hardware.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
